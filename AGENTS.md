@@ -1,4 +1,4 @@
-# CLAUDE.md — gocldr
+# AGENTS.md — gocldr
 
 Guidance for Claude Code and other AI assistants working in this repository. Read
 the standard docs first:
